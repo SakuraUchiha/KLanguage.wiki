@@ -1,5 +1,5 @@
-# Przed tobą dokumentacja języka K, podzielona na kilka tematycznych zagadnień:
-1.Standardowe wejście i wyjście 
+*** Przed tobą dokumentacja języka K, podzielona na kilka tematycznych zagadnień:
+1. Standardowe wejście i wyjście 
 2. Operator wyjścia
 3. Zmienne i ich typy
 4. Operatory przypisania, losowości i wejścia
