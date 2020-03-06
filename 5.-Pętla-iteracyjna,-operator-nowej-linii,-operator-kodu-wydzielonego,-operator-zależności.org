@@ -1,0 +1,47 @@
+W poprzedniej sekcji poznałeś/aś kilka bardzo ważnych operatorów. W tej lekcji poznasz ich jeszcze trzy i dodatkowo bardzo ważną strukturę - pętlę iteracyjną.
+*** Struktura
+W języku K można wyróżnić trzy elementy składniowe, które współdziałając tworzą program.
+Są to:
+1. zmienne, czyli "szufladki" danych,
+2. funkcje, czyli przetwarzacze danych
+3. struktury, czyli bardziej skomplikowane bloki programu, które mogą wykorzystywać każdy z powyższych elementów.
+Struktury można również nazwać "mini-programami" wewnątrz większego programu, ponieważ korzystają z kodu wydzielonego.
+Jego definicję podam w następnej lekcji.
+
+*** Pętla iteracyjna
+Jest to struktura, która powtarza konkretny blok wydzielonego kodu określoną ilość razy.
+Jej zapis wygląda następująco:
+Loop[kod_wydzielony]:liczba_iteracji
+
+Przykład zastosowania:
+
+tekst=T;Cześć
+Loop[Print#!tekst]:10
+wynik:
+Cześć
+Cześć
+Cześć
+...
+Cześć
+10 razy.
+
+*** Operator zależności typu II (strukturalnego)
+Ten operator oznaczany : przypisuje wartości argumentom w strukturze.
+Przykład zastosowania:
+
+Loop[Print#Read]:8
+*** Operator nowej linii
+Operator ten zastępuje odstępy pomiędzy linijkami w kodzie wydzielonym sprawiając, że można go zapisać wewnątrz struktury.
+Zapisujemy go znakiem /.
+Przykład zastosowania:
+
+Loop[tekst=T;cześć/Print#!tekst]:3
+*** Operator kodu wydzielonego
+Ten operator w zapisie składa się z dwóch znaków [ i ], które oznaczają początek i koniec kodu wydzielonego.
+Przykład zastosowania:
+
+Loop[a=N;$/Print#!a]:4
+
+Zadanie domowe:
+Napisz program, który będzie swego rodzaju spamem używając struktury pętli i nowo poznanych operatorów.
+
