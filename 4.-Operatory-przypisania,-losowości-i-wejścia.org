@@ -1,0 +1,23 @@
+Na poprzedniej lekcji poznaliśmy zmienne i typy danych. Teraz pora rozwinąć ten temat.
+*** Operator przypisania
+Operator przypisania to nic innego jak zwykłe =. Jak sama nazwa mówi przypisuje on wartość i typ danych zmiennej o konkretnej nazwie. 
+Przykład zastosowania:
+
+pi=N;3.14159265...
+*** Operator losowości
+Ten operator oznaczany jako $ i podawany zamiast wartości przypisuje zmiennej losową wartość, w przypadku liczby z pośród całego zakresu podanego w lekcji poprzedniej, w przypadku flagi True lub False, a w przypadku tekstu losowy znak.
+Przykład zastosowania:
+
+lotto=N;$
+*** Operator wejścia
+Operator wejścia, oznaczany znakiem & to wywołanie znanej już funkcji Read na potrzeby zmiennej, w tym wypadku użytkownik wprowadza dane z klawiatury do zmiennej, a nie do funkcji Print. Jest to jeden z najważniejszych operatorów w języku K, w którym to właśnie operatory pełnią główną rolę niczym partykuły w języku japońskim.
+Przykład zastosowania:
+
+imie=T;&
+
+wiek=N;&
+
+czy_lubisz_ryby=B;&
+
+*** Zadanie Domowe
+Napisz program który poprosi użytkownika o podanie danych osobowych i zapisze je do zmiennych, których wartość następnie wyświetli razem z wynikiem losowania Lotto.
