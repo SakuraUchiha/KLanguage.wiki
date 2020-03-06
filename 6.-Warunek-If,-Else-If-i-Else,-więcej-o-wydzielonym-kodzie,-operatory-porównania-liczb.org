@@ -1,0 +1,67 @@
+W poprzedniej lekcji poznaliśmy pierwszą strukturę - pętle iteracyjną. Teraz przyszła pora na opanowanie struktur If, Else If i Else. Ale najpierw pora wreszcie wyjaśnić co to jest kod wydzielony.
+*** Kod wydzielony
+Kiedy używamy pętli to między kwadratowymi nawiasami zapisujemy kod, która ta pętla ma powtarzać. Tak naprawdę nieświadomie tworzymy program wewnątrz programu. Kod wydzielony jest to, więc kod, który wykonywany jest przez jakąś strukturę pod pewnym warunkiem niezależnie od głównego programu.
+*** Operatory porównania liczb
+Załóżmy, że mamy dwie zmienne liczbowe a=N;15 i b=N;30. Jak sprawdzić, która z nich jest większa, a może są one równe? Do tego celu służą operatory porównania liczb. Jest ich cztery: 
+1. operator równości = 
+2. operator nierówności ! (to jest właśnie druga funkcja operatora wykrzyknika, o której wspomniałem w jednej z poprzednich lekcji)
+3. operator większości >
+4. operator mniejszości <
+Są one wykorzystywane w warunkach If i Else If.
+*** Warunek If
+Warunek If to struktura, która wykonuje kod wydzielony tylko, jeśli podany warunek jest prawdziwy. 
+Zapisujemy go w ten sposób: 
+
+If(warunek)[kod]
+
+Warunek If jest jedną z najważniejszych struktur języka K i daje wiele możliwości.
+Przykład zastosowania:
+
+a=N;15
+
+b=N;30
+
+c=T;a jest mniejsze od b
+
+If(a < b)[Print#!c]
+
+*** Warunek Else If
+Warunek Else If wykonuje dany kod tylko jeśli warunek struktury If lub Else If powyżej niego był nieprawdziwy.
+Co to znaczy? Else If wykonuje kod, wtedy, gdy If lub Else If ponad nim go nie wykonał.
+
+Pierwszy warunek Else If musi być poprzedzony If'em a każdy następny Else If'em.
+
+Warunek ten zapisujemy tak samo jak If:
+
+Else If(warunek)[kod]
+
+Przykład użycia:
+
+a=N;15
+b=N;15
+
+If(a > b)[Print#!a]
+Else if(a < b)[Print#!b]
+Else if(a = b)[Print#!a/Print#!b]
+
+*** Else
+Else to struktura, która wykonuje swój kod w momencie, w którym If lub Else If powyżej niej swojego kodu nie wykonał.
+Różnica pomiędzy Else If a Else jest taka, że Else If sprawdza dodatkowy warunek, a Else automatycznie wykonuje kod.
+
+Strukturę Else zapisujemy w ten sposób:
+
+Else[kod]
+
+Przykład użycia
+
+a=N;15
+b=N;15
+
+c=T;liczby są równe
+
+If(a > b)[Print#!a]
+Else if(a < b)[Print#!b]
+Else[Print#!c]
+
+*** Zadanie Domowe
+Napisz program, który pobierze od użykownika jego wiek i sprawdzi, czy jest on pełnoletni, a jeśli nie, czy ma powyżej 13 lat.
