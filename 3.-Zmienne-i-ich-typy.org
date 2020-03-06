@@ -1,0 +1,45 @@
+Podczas pierwszej lekcji w tym kursie wspomniałem coś o zmiennych. W tej sekcji ten temat wytłumaczę.
+*** Co to jest zmienna?
+Zmienna to część pamięci RAM wydzielona na potrzeby programu. Prościej mówiąc jest to szufladka w pamięci, która pozwala na przechowanie jakiś danych. Właśnie, ale w jaki sposób program odróżnia liczby od na przykład tekstu?
+*** Typy danych
+Typem danych nazywamy rodzaj informacji, którą możemy w danej zmiennej przechować. Liczba typów danych nie jest jednoznacznie zdefiniowana i zależy od języka programowania. W językach C# i C++ typów jest ponad 10, a w PHP, Pythonie i JavaScripcie: 0 (tam zmienna może zmieniać typ danych na bieżąco), natomiast w języku K są 3.
+
+1. Liczba, oznaczana jako N to typ, który przechowuje liczby rzeczywiste z zakresu od -3.4×10^38 do +3.4×10^38.
+2. Tekst, oznaczany jako T to typ, który przechowuje oczywiście tekst.
+3. Flaga, oznaczana jako B to typ, który przyjmuje wartości True/False(Prawda/Fałsz).
+
+*** Tworzenie zmiennej
+Aby utworzyć zmienną trzeba podać trzy bardzo ważne elementy:
+1. nazwa, pozwala odróżnić zmienne od siebie i ułatwia ich późniejsze wykorzystanie w programie
+2. typ danych, pozwala ograniczyć rodzaj danych przechowywany w danej zmiennej
+3. wartość, pozwala na manipulację danymi przez nieustanne jej modyfikowanie
+
+A jak to wygląda w praktyce? W taki oto sposób:
+
+nazwa=typ_danych;wartość
+
+Przykładową zmienną wykorzystywaliśmy już przy okazji pierwszej lekcji, ale pozwolę sobie ją przywołać:
+
+tekst=T;Witaj Świecie
+
+A teraz inne typy danych:
+
+liczba=N;-0,3131313
+
+flaga=B;False
+
+*** Zastosowanie
+Zmienne mają ogromną ilość zastosowań i są niezbędne w każdym języku programowania. Przykład zastosowania to wyświetlanie tekstu na ekranie przy pomocy funkcji Print. Tylko jak otrzymać wartość funkcji? Czy wystarczy tylko podać jej nazwę i tyle? Jeżeli uważnie przepisywałeś/aś kod z pierwszej lekcji to zauważyłeś/aś pewnie, że trzeba zastosować operator, wykrzyknik. Ten operator ma dwie funkcje, ale dzisiaj omówimy tylko jedną z nich. Operator ten nosi nazwę operator zależności typu I.
+
+*** Operator zależności typu I, czyli dostęp do wartości zmiennych
+Załóżmy, że mamy taką zmienną:
+a=T;36.6*C 
+i chcemy wyświetlić jej wartość w konsoli. Zrobimy to oczywiście za pomocą funkcji Print i operatora zależności typu I:
+
+a=T;36.6*C
+
+Print#!a
+
+*** Zadanie domowe
+Napisz program, w którym wykorzystasz wiedzę z poprzednich lekcji i użyj w nim wszystkich typów danych. 
+
