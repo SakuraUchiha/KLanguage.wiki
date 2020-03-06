@@ -1,4 +1,10 @@
 Na poprzedniej lekcji poznaliśmy zmienne i typy danych. Teraz pora rozwinąć ten temat.
+*** Operator oddzielający
+Operator oznaczany znakiem ; oddziela od siebie argumenty funkcji lub zmiennej.
+Przykład zastosowania:
+
+tekst=T;Lubię programować
+
 *** Operator przypisania
 Operator przypisania to nic innego jak zwykłe =. Jak sama nazwa mówi przypisuje on wartość i typ danych zmiennej o konkretnej nazwie. 
 Przykład zastosowania:
