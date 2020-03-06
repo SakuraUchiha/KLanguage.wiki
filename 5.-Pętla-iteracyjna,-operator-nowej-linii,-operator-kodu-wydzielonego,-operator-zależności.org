@@ -16,13 +16,20 @@ Loop[kod_wydzielony]:liczba_iteracji
 Przykład zastosowania:
 
 tekst=T;Cześć
+
 Loop[Print#!tekst]:10
 wynik:
+
 Cześć
+
 Cześć
+
 Cześć
+
 ...
+
 Cześć
+
 10 razy.
 
 *** Operator zależności typu II (strukturalnego)
