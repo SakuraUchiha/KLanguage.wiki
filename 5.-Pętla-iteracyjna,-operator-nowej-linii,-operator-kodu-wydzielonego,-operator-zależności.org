@@ -1,10 +1,12 @@
 W poprzedniej sekcji poznałeś/aś kilka bardzo ważnych operatorów. W tej lekcji poznasz ich jeszcze trzy i dodatkowo bardzo ważną strukturę - pętlę iteracyjną.
 *** Struktura
-W języku K można wyróżnić trzy elementy składniowe, które współdziałając tworzą program.
+W języku K można wyróżnić cztery elementy składniowe, które współdziałając tworzą program.
 Są to:
 1. zmienne, czyli "szufladki" danych,
 2. funkcje, czyli przetwarzacze danych
 3. struktury, czyli bardziej skomplikowane bloki programu, które mogą wykorzystywać każdy z powyższych elementów.
+4. operatory, czyli znaki pozwalające dostać się do właściwości danej zmiennej, struktury lub funkcji
+
 Struktury można również nazwać "mini-programami" wewnątrz większego programu, ponieważ korzystają z kodu wydzielonego.
 Jego definicję podam w następnej lekcji.
 
