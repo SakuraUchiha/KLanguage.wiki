@@ -2,16 +2,17 @@ W tej sekcji dowiesz się jak wyświetlać tekst w konsoli swojej aplikacji oraz
 Ale najpierw trochę teorii:
 *** Wyjście: Funkcja Print
 Do wypisywania tekstu na ekranie służy funkcja Print a jej struktura wygląda następująco:
-=
+
 Print#!zmienna tekstowa
-=
+
 Na tym etapie nie musisz wiedzieć czym jest zmienna, więc możesz śmiało kopiować kod, w którym jest wykorzystywana.
 
 A więc wreszcie pora na konkretny przykład wypisania tekstu na ekranie w języku K:
-=
+
 tekst=T;Witaj Świecie
+
 Print#!tekst
-=
+
 Jeśli wszystko dobrze przepisałeś/aś to powinieneś/powinnaś zobaczyć napis Witaj Świecie w konsoli aplikacji.
 
 *** Wejście: funkcja Read
