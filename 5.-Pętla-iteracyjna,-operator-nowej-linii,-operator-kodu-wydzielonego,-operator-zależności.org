@@ -49,6 +49,6 @@ Przykład zastosowania:
 
 Loop[a=N;$/Print#!a]:4
 
-Zadanie domowe:
+*** Zadanie domowe:
 Napisz program, który będzie swego rodzaju spamem używając struktury pętli i nowo poznanych operatorów.
 
