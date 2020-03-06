@@ -1,0 +1,40 @@
+W tej sekcji dowiesz się jak wyświetlać tekst w konsoli swojej aplikacji oraz jak pobrać dane z klawiatury.
+Ale najpierw trochę teorii:
+*** Wyjście: Funkcja Print
+Do wypisywania tekstu na ekranie służy funkcja Print a jej struktura wygląda następująco:
+=
+Print#!zmienna tekstowa
+=
+Na tym etapie nie musisz wiedzieć czym jest zmienna, więc możesz śmiało kopiować kod, w którym jest wykorzystywana.
+
+A więc wreszcie pora na konkretny przykład wypisania tekstu na ekranie w języku K:
+=
+tekst=T;Witaj Świecie
+Print#!tekst
+=
+Jeśli wszystko dobrze przepisałeś/aś to powinieneś/powinnaś zobaczyć napis Witaj Świecie w konsoli aplikacji.
+
+*** Wejście: funkcja Read
+Do wczytywania tekstu z klawiatury służy funkcja Read. Funkcja ta jest tzw. funkcją zależną lub niesamodzielną, 
+ponieważ nie można jej wywołać bez ingerencji innych funkcji. Żeby Read zadziałał musi zastąpić kod po # w funkcji Print.
+Trochę zawiłe? Śpieszę z przykładem:
+
+Wywołanie funkcji Print:
+
+tekst=T;Cześć
+Print#!tekst=
+
+Wywołanie funkcji Read: 
+
+Print#Read
+
+Więc co tu się właściwie wydarzyło? Nastąpiła zmiana tzw. argumentu funkcji Print, a dokładniej elementu: !tekst, na
+Read, przez co na ekranie zobaczymy to co wpiszemy z klawiatury.
+
+Przetestuj drugą funkcję, jeżeli wszystko zrobiłeś/aś poprawnie powinienieś\powinnaś zobaczyć napis: "Input:" i móc
+wpisać tekst z klawiatury.
+
+*** Zadanie Domowe
+Spróbuj napisać program który zapyta użytkownika o imię i nazwisko.
+Następnie niech powita go słowami "Witaj użytkowniku!"
+
