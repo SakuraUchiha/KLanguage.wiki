@@ -1,0 +1,16 @@
+W tej lekcji dowiesz się czym jest i do czego służy operator wyjścia.
+### Definicja
+Operator wyjścia to operator, który przekierowuje zmienną lub wynik działania funkcji do wysłania na standardowe wyjście.
+Brzmi skomplikowanie? Tylko w teorii w praktyce operator ten jest bardzo łatwy w opanowaniu i zrozumieniu. Ty nieświadomie wykorzystałeś/aś go w poprzednim zadaniu domowym. I to kilka razy!
+### Praktyka i zastosowanie
+Operator wyjścia zapisujemy jako znak # i podajemy po funkcji obsługującej standardowe wyjście, na przykład funkcji Print, którą opanowałeś/aś w poprzedniej sekcji kursu.
+
+Dobra to pora wreszcie na jakiś przykład:
+
+imie=T;Krzysztof
+Print#!imie
+
+Jak widzisz użycie tego operatora jest dość proste i zrozumiałe, ale kluczowe w dalszej nauce.
+
+### Zadanie domowe:
+Wykorzystaj operator wyjścia oraz wiedzę z poprzedniej lekcji do stworzenia 5 pytaniowego wywiadu z użytkownikiem.
