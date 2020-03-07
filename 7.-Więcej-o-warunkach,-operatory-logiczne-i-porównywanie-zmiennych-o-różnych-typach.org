@@ -1,0 +1,20 @@
+W poprzedniej lekcji poznaliśmy struktury warunkowe i porównywanie zmiennych liczbowych. Dzisiaj rozwiniemy trochę ten temat poznając więcej możliwości porównywania zmiennych o różnych typach.
+
+*** Porównywanie tekstów
+Do porównywania tekstów służą nam operatory:
+1. == takie samo jak
+2. != inne niż
+
+Przykład:
+
+a=T;Lubię ryby
+
+b=T;Lubię koty
+
+If(a == b)[Print#!a]
+
+Else If(a != b)[Print#!b]
+
+
+
+
