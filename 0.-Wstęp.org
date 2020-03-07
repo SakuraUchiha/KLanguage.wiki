@@ -4,6 +4,9 @@
 3. Zmienne i ich typy
 4. Operator oddzielający. Operatory przypisania, losowości i wejścia
 5. Pętla iteracyjna, operator nowej linii, operator kodu wydzielonego, operator zależności
-6. Warunek If, więcej o wydzielonym kodzie, operatory porównania liczb
+6. Warunek If, Else If i Else, więcej o wydzielonym kodzie, operatory porównania liczb
+7. 
+8. 
+9. 
 
 Więcej funkcji już wkrótce!
