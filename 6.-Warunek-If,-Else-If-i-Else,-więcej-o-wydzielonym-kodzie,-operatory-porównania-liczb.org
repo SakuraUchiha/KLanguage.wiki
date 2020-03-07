@@ -43,7 +43,9 @@ a=N;15
 b=N;15
 
 If(a > b)[Print#!a]
+
 Else if(a < b)[Print#!b]
+
 Else if(a == b)[Print#!a/Print#!b]
 
 *** Else
@@ -62,7 +64,9 @@ b=N;15
 c=T;liczby są równe
 
 If(a >= b)[Print#!a]
+
 Else if(a < b)[Print#!b]
+
 Else[Print#!c]
 
 *** Zadanie Domowe
