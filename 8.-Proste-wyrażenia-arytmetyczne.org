@@ -1,0 +1,39 @@
+Poznaliśmy już zmienne liczbowe i wiemy jak je tworzyć. Zadasz sobie pewnie pytanie: "Ale jak zmienić wartość zmiennej? Jak dodawać i odejmować zmienne? itp.". Do tego celu służy nam operator wyrażenia, oznaczny @. Można go wykorzystać zarówno w funkcji Print, jak i przy tworzeniu zmiennej, ale również przy zmienianiu jej wartości. Dobrze, ale jak zmienić wartość zmiennej?
+*** Zmiana wartości zmiennej
+Dokonujemy tego w taki sam sposób, jak przy tworzeniu zmiennej, czyli według wzoru:
+
+nazwa=typ;wartość
+
+Zastanawiasz się pewnie, czy oznacza to, że zmienna może zmieniać swój typ. Tak, ale tylko wtedy, kiedy programista to kontroluje. To on podaje, kiedy, jak i jaki typ posiada teraz dana zmienna.
+
+*** Obsługa wyrażeń arytmetycznych
+
+Załóżmy, że chcemy obliczyć takie wyrażenie:
+
+156 + 2415 * (15 + 13) / 20
+
+W funkcji Print zrobimy to następująco:
+
+Print#@156 + 2415 * (15 + 13) / 20@
+
+A jako wartość zmiennej:
+
+w=N;@156 + 2415 * (15 + 13) / 20@
+
+W wyrażeniach możemy, też używać utworzonych przez nas zmiennych:
+
+a=N;15
+
+Print#@a * a + 15 * 25 + 30 * (25 / 2)@
+
+Zmienne te muszą mieć typu liczba, ale nie może być flagą. Dopiero zmienna, do której wartość tego wyrażenia zapisujemy musi być liczbą.
+
+Błędem nie będzie więc taki kod:
+
+a=T;15
+
+b=N;@a * a + 15@
+
+*** Zadanie domowe
+Napisz program, który będzie odliczał od dziesięciu do zera. W tym celu musisz użyć zmiennej ustawionej na początku na 10.
+Następnie w pętli iteracyjnej (10 powtórzeń) wyświetlaj wartość zmiennej na ekranie, a potem zmniejszaj ją o 1.
