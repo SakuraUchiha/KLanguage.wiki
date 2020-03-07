@@ -26,7 +26,7 @@ a=N;15
 
 Print#@a * a + 15 * 25 + 30 * (25 / 2)@
 
-Zmienne te muszą mieć typu liczba, ale nie może być flagą. Dopiero zmienna, do której wartość tego wyrażenia zapisujemy musi być liczbą.
+Zmienne te nie muszą mieć typu liczba, ale nie mogą być flagą. Dopiero zmienna, do której wartość tego wyrażenia zapisujemy musi być liczbą.
 
 Błędem nie będzie więc taki kod:
 
