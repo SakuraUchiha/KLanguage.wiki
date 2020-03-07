@@ -1,0 +1,35 @@
+W ostatnich lekcjach skupiliśmy się na zmiennych i strukturach, ale czasami przyda nam się, też możliwość utworzenia jakiegoś pliku, napisania w nim czegoś, czy też wczytania tekstu z pliku do zmiennej. Do tego celu posłużą nam trzy funkcje:
+FileCreate, FileRead i FileWrite. Funkcje FileCreate i FileWrite to funkcje niezależne, a funkcja FileRead jest funkcją zależną.
+
+*** FileCreate
+Aby utworzyć plik używamy funkcji FileCreate. Jej wzór wygląda następująco:
+
+FileCreate(ścieżka do pliku)
+
+Ścieżka nie może być utworzoną przez nas zmienną musi być podana ręcznie wraz z rozszerzeniem pliku.
+
+Ta funkcja jest tak prosta w użyciu, że raczej nie muszę dawać przykładu.
+*** FileWrite
+Jej wzór wygląda następująco: FileWrite(ścieżka do pliku;tekst pliku). Tekst pliku możemy podać jako zmienną, ale używając słowa kluczowego var.
+
+tekst=T;Witaj świecie
+
+FileWrite(ścieżka do pliku;var:tekst)
+
+Ciekawe może się Tobie wydać, że można użyć funkcji FileWrite nawet, gdy podany plik nie istnieje. Jak to możliwe?
+Funkcja FileWrite sama utworzy plik, jeśli ten nie istnieje. Problem pojawia się, gdy folder podany w ścieżce nie istnieje, wówczas program wyłączy się z błędem krytycznym.
+
+*** FileRead
+Ta funkcja to funkcja zależna, więc można ją wywołać tylko jako argument funkcji Print lub jako wartość zmiennej tekstowej.
+Jej wzór wygląda następująco: FileRead(ścieżka do pliku).
+
+Przykład użycia w funkcji Print:
+
+Print#FileRead(ścieżka do pliku)
+
+jako wartości zmiennej:
+
+tekst_z_pliku=T;FileRead(ścieżka do pliku)
+
+*** Zadanie Domowe
+Napisz program, który wczyta dane osobowe użytkownika i zapisze je w pliku tekstowym(wystarczy podać nazwę pliku z rozszerzeniem a plik utworzy się w folderze programu).
