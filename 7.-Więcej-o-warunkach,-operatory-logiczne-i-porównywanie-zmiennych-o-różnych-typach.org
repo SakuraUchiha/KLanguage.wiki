@@ -5,16 +5,51 @@ Do porównywania tekstów służą nam operatory:
 1. == takie samo jak
 2. != inne niż
 
+Ale nie możemy po prostu napisać zmiennych jako nazwy musimy zaznaczyć, że te zmienne to tekst, dlatego musimy zapisać warunek w taki sposób: 
+
+\"var:zmienna\" == \"tekst\" lub \"var:zmienna1\" != \"var:zmienna2\" itp.
+
 Przykład:
 
 a=T;Lubię ryby
 
 b=T;Lubię koty
 
-If(a == b)[Print#!a]
+If(\"var:a\" == \"var:b\")[Print#!a]
 
 Else If(a != b)[Print#!b]
+*** Porównywanie zmiennych prawda/fałsz
+Do porównywania flag służą nam operatory:
+1. == takie samo jak
+2. != inne niż
+3. ! zaprzeczenie (użycie: zmienna1 == !zmienna2 lub zmienna1 != !zmienna2 itp.)
 
+Przykład zastosowania:
+
+a=B;True
+
+b=B;False
+
+If(a == !b)[Print#!a]
+
+*** Operatory logiczne
+No dobrze, ale co jeśli chcemy sprawdzić kilka warunków na raz w jednej strukturze? W tym wypadku z pomocą przyjdą nam operatory logiczne:
+1. &&, czyli i (użycie: warunek a && warunek b) cały warunek jest prawdziwy tylko, jeśli oba warunki składowe są prawdziwe
+2. ||, czyli lub (użycie: warunek a || warunek b) cały warunek jest prawdziwy, kiedy chociaż jeden z warunków składowych jest prawdziwy
+
+Przykład zastosowania:
+
+login=T;Jan123
+haslo=T;qwerty
+
+l=T;&
+h=T;&
+
+If(\"var:l\" == \"var:login\" && \"var:h\" == \"var:haslo\")[Print#Read]
+
+*** Zadanie domowe
+Napisz program, który będzie imitował logowanie do banku, zapisz pin jako zmienną liczbową, a login jako tekst.
+Wykorzystaj operatory logiczne. Następnie wczytaj dane logowania z klawiatury do dwóch osobnych zmiennych tak, jak w przykładzie powyżej. Jeśli użytkownik poda poprawne dane wyświetl: "Witaj ponownie!", a jeśli nie to wyświetl: "Niepoprawne dane!".
 
 
 
