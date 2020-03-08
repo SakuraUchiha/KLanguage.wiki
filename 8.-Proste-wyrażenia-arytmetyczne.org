@@ -7,24 +7,31 @@ nazwa=typ;wartość
 Zastanawiasz się pewnie, czy oznacza to, że zmienna może zmieniać swój typ. Tak, ale tylko wtedy, kiedy programista to kontroluje. To on podaje, kiedy, jak i jaki typ posiada teraz dana zmienna.
 
 *** Obsługa wyrażeń arytmetycznych
+W wyrażeniach arytmetycznych wykorzystujemy operatory takie jak
+1. dodawanie +
+2. odejmowanie -
+3. mnożenie *
+4. dzielenie :
+
+Przykłady:
 
 Załóżmy, że chcemy obliczyć takie wyrażenie:
 
-156 + 2415 * (15 + 13) / 20
+156 + 2415 * (15 + 13) : 20
 
 W funkcji Print zrobimy to następująco:
 
-Print#@156 + 2415 * (15 + 13) / 20@
+Print#@156 + 2415 * (15 + 13) : 20@
 
 A jako wartość zmiennej:
 
-w=N;@156 + 2415 * (15 + 13) / 20@
+w=N;@156 + 2415 * (15 + 13) : 20@
 
 W wyrażeniach możemy, też używać utworzonych przez nas zmiennych:
 
 a=N;15
 
-Print#@a * a + 15 * 25 + 30 * (25 / 2)@
+Print#@a * a + 15 * 25 + 30 * (25 : 2)@
 
 Zmienne te nie muszą mieć typu liczba, ale nie mogą być flagą. Dopiero zmienna, do której wartość tego wyrażenia zapisujemy musi być liczbą.
 
