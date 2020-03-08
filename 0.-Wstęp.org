@@ -8,6 +8,7 @@
 7. Więcej o warunkach, operatory logiczne i porównywanie zmiennych o różnych typach
 8. Proste wyrażenia arytmetyczne
 9. Operacje na plikach tekstowych
+10. Własne funkcje i metody(funkcje zależne)
 
 Więcej funkcji już wkrótce!
 
