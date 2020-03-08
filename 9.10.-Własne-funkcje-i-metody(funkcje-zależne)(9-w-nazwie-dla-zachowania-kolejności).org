@@ -45,3 +45,6 @@ Ale dlaczego nazwy funkcji i metod poprzedzamy wykrzyknikiem? Aby kompilator wie
 
 *** Zadanie domowe
 Napisz prosty kalkulator na dwie liczby. Liczby pobierz przy pomocy operator & i stwórz cztery metody Dodaj, Odejmij, Pomnoz i Podziel(patrz przykład tworzenia metod). Następnie wypisz wyniki wszystkich czterech działań.
+
+*** Bonus
+Na stronie na facebooku pod tym linkiem:[[https://www.facebook.com/Język-K-107616304190609][Język K Facebook]] możecie zgłaszać projekty swoich funkcji, a te najciekawsze wprowadzę na stałe do języka jako funkcje wbudowane. W ten sposób wspomożecie rozwój projektu i zwiększycie możliwości programistyczne.
