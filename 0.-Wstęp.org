@@ -33,8 +33,8 @@ Kilka rad:
 (Po lekcji nr 3)
 3. Nazywaj zmienne tak, żeby ich nazwa mniej więcej mówiła co przechowują i nie przesadzaj z jej długością
 4. Możesz nazywać zmienne na trzy sposoby, ale nie możesz używać w nazwach liczb i istniejących nazw funkcji, struktur lub operatorów, sposoby nazywania:
-1. Pierwsze litery każdego słowa z wielkiej litery
-2. Pierwsza litera pierwszego słowa mała, każde kolejne słowo rozpoczynane wielką literą
-3. Każde słowo rozpoczynane małą literą, słowa oddzielane znakiem _ lub -. 
+  1. Pierwsze litery każdego słowa z wielkiej litery
+  2. Pierwsza litera pierwszego słowa mała, każde kolejne słowo rozpoczynane wielką literą
+  3. Każde słowo rozpoczynane małą literą, słowa oddzielane znakiem _ lub -. 
 
 Zapraszam do głównej części kursu! Miłej nauki i zabawy!
