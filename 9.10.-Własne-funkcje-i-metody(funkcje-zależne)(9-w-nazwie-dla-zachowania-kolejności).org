@@ -1,4 +1,4 @@
-W poprzedniej lekcji poznaliśmy aż trzy nowe funkcje. Prawda jest taka, że póki co poznałeś już wszystkie funkcje języka K.
+W poprzedniej lekcji poznaliśmy aż trzy nowe funkcje. Prawda jest taka, że póki co poznałeś/aś już wszystkie funkcje języka K.
 Oczywiście język jest cały czas rozwijany, ale w międzyczasie warto by było umieć tworzyć własne funkcje. Z tego powodu w tej lekcji zajmiemy się właśnie tym zagadnieniem.
 
 *** Własne funkcje
