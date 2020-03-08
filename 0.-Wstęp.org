@@ -30,7 +30,8 @@ Pamiętaj również, że projekt, nad którym aktualnie pracujesz otworzy się s
 Kilka rad:
 1. Zapisuj jak najczęściej
 2. Staraj się pisać kod czytelnie
-3. (Po lekcji nr 3)Nazywaj zmienne tak, żeby ich nazwa mniej więcej mówiła co przechowują i nie przesadzaj z jej długością
+(Po lekcji nr 3)
+3. Nazywaj zmienne tak, żeby ich nazwa mniej więcej mówiła co przechowują i nie przesadzaj z jej długością
 4. Możesz nazywać zmienne na trzy sposoby, ale nie możesz używać w nazwach liczb i istniejących nazw funkcji, struktur lub operatorów, sposoby nazywania:
 1. Pierwsze litery każdego słowa z wielkiej litery
 2. Pierwsza litera pierwszego słowa mała, każde kolejne słowo rozpoczynane wielką literą
