@@ -1,0 +1,47 @@
+W poprzedniej lekcji poznaliśmy aż trzy nowe funkcje. Prawda jest taka, że póki co poznałeś już wszystkie funkcje języka K.
+Oczywiście język jest cały czas rozwijany, ale w międzyczasie warto by było umieć tworzyć własne funkcje. Z tego powodu w tej lekcji zajmiemy się właśnie tym zagadnieniem.
+
+*** Własne funkcje
+Aby utworzyć własną funkcję musimy, gdzieś w programie, ale pod zmiennymi lub własnymi funkcjami, których chcemy wewnątrz naszej nowej funkcji użyć i ponad kodem, który tej funkcji używa, napisać linijkę według takiego schematu:
+
+Function#nazwa;[kod_wydzielony]
+
+Przykład własnej funkcji:
+
+Function#HelloWorld;[a=T;Hello World/Print#a]
+
+*** Własna metoda (funkcja zależna)
+Tworzenie metody jest podobne do tworzenia funkcji, ale schemat jest trochę inny:
+
+Method#typ;nazwa;[kod_wydzielony]=wartość_do_zwrócenia
+
+Metoda musi mieć podany typ tak samo, jak zmienna. A wartość zwracana to nic innego, jak wartość, którą otrzyma zmienna lub funkcja, od której nasza metoda jest zależna. Wartość zwracana może być podana ręcznie lub jako zmienna (podana jako var:nazwa_zmiennej).
+
+Przykład własnej metody:
+
+a=N;&
+
+b=N;&
+
+Method#N;Dodaj;[c=N;@a + b@]=var:c
+
+*** Wywoływanie własnych funkcji i metod
+Aby wywołać własną funkcję musimy w dowolnym miejscu w programie, ale pod linijką tworzenia funkcji napisać nazwę naszej funkcji poprzedzoną wykrzyknikiem:
+
+!nazwa_funkcji
+
+Przykład:
+
+!HelloWorld
+
+Własne metody wywołujemy tak samo, jak funkcje Read, czy FileRead, czyli jako wartość zmiennej lub argument funkcji Print.
+Ale nazwę metody poprzedzamy wykrzyknikiem.
+
+Przykład
+
+Print#!Dodaj
+
+Ale dlaczego nazwy funkcji i metod poprzedzamy wykrzyknikiem? Aby kompilator wiedział, że ma doczynienia z zewnętrzną funkcją lub metodą i nie szukał jej w funkcjach i metodach wbudowanych.
+
+*** Zadanie domowe
+Napisz prosty kalkulator na dwie liczby. Liczby pobierz przy pomocy operator & i stwórz cztery metody Dodaj, Odejmij, Pomnoz i Podziel(patrz przykład tworzenia metod). Następnie wypisz wyniki wszystkich czterech działań.
