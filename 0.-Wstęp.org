@@ -12,7 +12,7 @@
 Więcej funkcji już wkrótce!
 
 Środowisko programistyczne do pobrania tutaj:
-[[https://konarjustgames.000webhostapp.com][IDE:]]
+[[https://konarjustgames.000webhostapp.com][Pobierz środowisko]]
 
 Po pobraniu wypakuj archiwum do nowego folderu w dowolnym miejscu i uruchom aplikację K_Ide.
 Powinienieneś/aś zobaczyć okno z edytorem tekstu, menu oraz trzy przyciski kolejno od lewej.
