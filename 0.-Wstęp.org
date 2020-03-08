@@ -10,3 +10,30 @@
 9. Operacje na plikach tekstowych
 
 Więcej funkcji już wkrótce!
+
+Środowisko programistyczne do pobrania tutaj:
+[[https://konarjustgames.000webhostapp.com][IDE:]]
+
+Po pobraniu wypakuj archiwum do nowego folderu w dowolnym miejscu i uruchom aplikację K_Ide.
+Powinienieneś/aś zobaczyć okno z edytorem tekstu, menu oraz trzy przyciski kolejno od lewej.
+1. Ten przycisk kompiluje program i go uruchamia
+2. Ten przycisk zatrzymuje aktualnie uruchomiony program
+3. Ten przycisk kompiluje program
+
+Aby ułatwić sobie pracę w środowisku warto nauczyć się kilku skrótów klawiszowych:
+1. Ctrl+S zapisz, najważniejszy skrót dla programistów
+2. Ctrl+N nowy projekt, tworzy nowy program
+3. Ctrl+L otwórz projekt, pozwala otworzyć istniejący plik projektu
+
+Pamiętaj również, że projekt, nad którym aktualnie pracujesz otworzy się sam po ponownym uruchomieniu środowiska.
+
+Kilka rad:
+1. Zapisuj jak najczęściej
+2. Staraj się pisać kod czytelnie
+3. (Po lekcji nr 3)Nazywaj zmienne tak, żeby ich nazwa mniej więcej mówiła co przechowują i nie przesadzaj z jej długością
+4. Możesz nazywać zmienne na trzy sposoby, ale nie możesz używać w nazwach liczb i istniejących nazw funkcji, struktur lub operatorów, sposoby nazywania:
+1. Pierwsze litery każdego słowa z wielkiej litery
+2. Pierwsza litera pierwszego słowa mała, każde kolejne słowo rozpoczynane wielką literą
+3. Każde słowo rozpoczynane małą literą, słowa oddzielane znakiem _ lub -. 
+
+Zapraszam do głównej części kursu! Miłej nauki i zabawy!
