@@ -1,1 +1,3 @@
-Welcome to the KLanguage wiki!
+Język K to niskopoziomowy język interpretowany. Jego interpreter i kompilator zostały napisane w języku C#.
+Kod źródłowy można znaleźć w tym repozytorium. Jest on dostępny do edycji i ulepszania dla każdego. 
+Aby zaoszczędzić pracę związaną z obliczaniem wartości wyrażeń arytmetycznych i logicznych, posiadając tylko tekst, interpreter korzysta z biblioteki MultiParse, która daje ogromne możliwości i jest łatwa w dostosowaniu do potrzeb języka. Dzięki niej interpreter potrafi, dostając taki tekst "15 + a * 25 - (2 * 15) : 20 * a", policzyć wartość tego wyrażenia. Jedyne co zostało przeze mnie zmienione w tej bibliotece to wprowadzenie zmiennych utworzonych w programie oraz podmiana operatora dzielenia "/" na ":", ponieważ operator "/" jest zarezerwowany do innych celów. Jeśli chcesz nauczyć się programować w języku K to tutaj znajdziesz kurs, który wyjaśni ci każdy aspekt programowania w K.
