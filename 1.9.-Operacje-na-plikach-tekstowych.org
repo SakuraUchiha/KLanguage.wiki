@@ -33,3 +33,5 @@ tekst_z_pliku=T;FileRead(ścieżka do pliku)
 
 *** Zadanie Domowe
 Napisz program, który wczyta dane osobowe użytkownika i zapisze je w pliku tekstowym(wystarczy podać nazwę pliku z rozszerzeniem a plik utworzy się w folderze programu).
+
+* Koniec Rozdziału Pierwszego
