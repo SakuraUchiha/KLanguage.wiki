@@ -1,3 +1,4 @@
+* Rozdział Pierwszy
 W tej sekcji dowiesz się jak wyświetlać tekst w konsoli swojej aplikacji oraz jak pobrać dane z klawiatury.
 Ale najpierw trochę teorii:
 *** Wyjście: Funkcja Print
