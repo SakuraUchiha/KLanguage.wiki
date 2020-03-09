@@ -1,22 +1,10 @@
-*** Przed tobą dokumentacja języka K, podzielona na kilka tematycznych zagadnień:
-1. Standardowe wejście i wyjście 
-2. Operator wyjścia
-3. Zmienne i ich typy
-4. Operator oddzielający. Operatory przypisania, losowości i wejścia
-5. Pętla iteracyjna, operator nowej linii, operator kodu wydzielonego, operator zależności
-6. Warunek If, Else If i Else, więcej o wydzielonym kodzie, operatory porównania liczb
-7. Więcej o warunkach, operatory logiczne i porównywanie zmiennych o różnych typach
-8. Proste wyrażenia arytmetyczne
-9. Operacje na plikach tekstowych
-10. Własne funkcje i metody(funkcje zależne)
-
-Więcej funkcji już wkrótce!
+*** Przed tobą dokumentacja języka K, podzielona na kilka rozdziałów, z których każdy będzie omawiał po dziewięć tematycznych zagadnień.
 
 Środowisko programistyczne do pobrania tutaj:
 [[https://konarjustgames.000webhostapp.com][Pobierz środowisko]]
 
 Po pobraniu wypakuj archiwum do nowego folderu w dowolnym miejscu i uruchom aplikację K_Ide.
-Powinienieneś/aś zobaczyć okno z edytorem tekstu, menu oraz trzy przyciski kolejno od lewej.
+Powinienieneś/aś zobaczyć okno z edytorem tekstu, menu oraz trzema przyciskami, kolejno od lewej:
 1. Ten przycisk kompiluje program i go uruchamia
 2. Ten przycisk zatrzymuje aktualnie uruchomiony program
 3. Ten przycisk kompiluje program
@@ -31,6 +19,7 @@ Pamiętaj również, że projekt, nad którym aktualnie pracujesz otworzy się s
 Kilka rad:
 1. Zapisuj jak najczęściej
 2. Staraj się pisać kod czytelnie
+
 (Po lekcji nr 3)
 3. Nazywaj zmienne tak, żeby ich nazwa mniej więcej mówiła co przechowują i nie przesadzaj z jej długością
 4. Możesz nazywać zmienne na trzy sposoby, ale nie możesz używać w nazwach liczb i istniejących nazw funkcji, struktur lub operatorów, sposoby nazywania:
