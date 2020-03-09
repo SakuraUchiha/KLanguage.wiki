@@ -1,3 +1,4 @@
+* Rozdział Drugi
 W poprzedniej lekcji dowiedzieliśmy się jak tworzyć własne funkcje i metody. Przy tej okazji warto, też poznać drugi rodzaj pętli, pętlę warunkową.
 *** Pętla warunkowa
 Pętla ta zamiast ilości powtórzeń za argument przyjmuje warunek podany w nawiasach zwykłych. Schemat:
