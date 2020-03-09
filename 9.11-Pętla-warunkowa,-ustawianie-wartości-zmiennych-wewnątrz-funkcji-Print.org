@@ -1,0 +1,28 @@
+W poprzedniej lekcji dowiedzieliśmy się jak tworzyć własne funkcje i metody. Przy tej okazji warto, też poznać drugi rodzaj pętli, pętlę warunkową.
+*** Pętla warunkowa
+Pętla ta zamiast ilości powtórzeń za argument przyjmuje warunek podany w nawiasach zwykłych. Schemat:
+
+Loop[kod]:(warunek)
+
+Przykład zastosowania:
+
+a=N;10
+
+Function#Odliczaj;[Loop[Print#!a/a=N;@a - 1@]:(a >= 0)]
+
+!Odliczaj
+
+*** Ustawianie wartości wewnątrz funkcji Print
+Z reguły pisząc programy, żeby wypisać tekst funkcją Print musieliśmy tworzyć zmienną, gdzieś wyżej, by następnie podać jej nazwę poprzedzoną wykrzyknikiem jako argument funkcji Print. Prawda jest taka, że tworzenie zmiennej i przypisywanie jej wartości to tak naprawdę instrukcja. Instrukcja może się zachowywać jak funkcja lub jak metoda w zależności od kontekstu.
+Więc kod:
+
+a=T;Witaj Świecie
+
+Print#!a
+
+Można skrócić w taki sposób:
+
+Print#a=T;Witaj Świecie
+
+*** Zadanie Domowe
+Napisz program, który będzie prosił o dane użytkownika i wypisywał tekst "Niepoprawne dane" tak długo, jak dane te będą niepoprawne. Przygotowanie: utwórz cztery zmienne tekstowe - login, haslo, l i h. Wartości login i haslo ustaw na wybrane przez siebie, a l i h pobierz z klawiatury. Następnie w pętli warunkowej wypisuj tekst i ponownie wczytuj dane z klawiatury do tych zmiennych.
